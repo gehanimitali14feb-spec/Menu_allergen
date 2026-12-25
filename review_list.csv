@@ -1,0 +1,268 @@
+id,restaurant,dish_name,description,reason
+D-001,Udupi Corner,Upma,South Indian breakfast.,description too short; nuts disagreement; dairy disagreement
+D-002,The Bake House,Chocolate Cake,,"description too short; may hide ingredients: cake; AI not sure; diet disagreement: rules veg, AI egg; dairy disagreement"
+D-003,Wok Express,Veg Hakka Noodles,Wheat noodles tossed with vegetables and soy sauce.,may hide ingredients: sauce
+D-004,Punjab Grill House,Murgh Dum Biryani,"Basmati rice and chicken marinated in curd, cooked dum style with ghee and saffron.",may hide ingredients: biryani; nuts disagreement
+D-005,Spice Route,Yellow Dal Fry,Tempered yellow lentils.,description too short; dairy disagreement
+D-006,Spice Route,Aloo Paratha,Stuffed paratha.,description too short; dairy disagreement
+D-007,Coastal Kitchen,Prawn Fry,Spicy fry.,description too short; AI not sure; gluten disagreement
+D-008,Wok Express,Egg Fried Rice,Rice stir fried with scrambled egg and soy sauce.,may hide ingredients: sauce
+D-009,Coastal Kitchen,Chicken Xacuti,,description too short; AI not sure
+D-010,Udupi Corner,Ven Pongal,Peppery rice and lentils.,may hide ingredients: pongal; nuts disagreement; dairy disagreement
+D-011,Green Leaf Cafe,Greek Salad,Fresh salad.,description too short; AI not sure; dairy disagreement
+D-012,Spice Route,Egg Curry,Boiled eggs in an onion tomato gravy.,may hide ingredients: curry; dairy disagreement
+D-014,Wok Express,Chilli Paneer,Indo-Chinese starter.,description too short; gluten disagreement
+D-015,Chowpatty Bites,Masala Chaas,Spiced summer drink.,description too short
+D-016,Chowpatty Bites,Kanda Poha,Maharashtrian breakfast.,description too short; nuts disagreement
+D-017,The Bake House,Thali of the Day,Changes daily.,description too short; may hide ingredients: thali; AI not sure; nuts disagreement; dairy disagreement; gluten disagreement
+D-019,Green Leaf Cafe,Chicken Caesar Salad,"Romaine, grilled chicken, croutons, parmesan and a dressing of egg yolk and anchovy.",may hide ingredients: caesar
+D-020,Chowpatty Bites,Paneer Tikka Roll,Paneer roll.,description too short; may hide ingredients: tikka
+D-021,Green Leaf Cafe,Veg Club Sandwich,"Triple decker sandwich with vegetables, cheese and mayonnaise.","diet disagreement: rules egg, AI veg"
+D-022,The Bake House,Chawal ki Kheer,Classic kheer.,description too short; may hide ingredients: kheer; nuts disagreement
+D-023,Green Leaf Cafe,French Fries,Crispy fries.,description too short
+D-024,Spice Route,Keema Pav,Spicy keema with pav.,may hide ingredients: keema; dairy disagreement
+D-025,Green Leaf Cafe,Veg Club Sandwich,"Triple decker sandwich with vegetables, cheese and mayonnaise.","diet disagreement: rules egg, AI veg"
+D-026,Udupi Corner,Idli Sambar,Steamed rice cakes with lentil sambar.,may hide ingredients: sambar
+D-028,The Bake House,Vegan Kheer,Dairy free kheer.,description too short; may hide ingredients: kheer; free-from or substitute claim needs checking; nuts disagreement; dairy disagreement
+D-029,Chowpatty Bites,Masala Chaas,Spiced summer drink.,description too short
+D-031,Coastal Kitchen,Chicken Xacuti,Goan curry.,description too short; may hide ingredients: curry
+D-033,The Bake House,Gajar ka Halwa,Carrots slow cooked in milk and ghee with almonds.,may hide ingredients: halwa
+D-036,Wok Express,Chilli Paneer,"Batter fried paneer tossed with peppers, soy and chilli sauce.",may hide ingredients: sauce; gluten disagreement
+D-037,The Bake House,Eggless Chocolate Cake,"Chocolate cake, no egg.","may hide ingredients: cake; free-from or substitute claim needs checking; diet disagreement: rules egg, AI veg; dairy disagreement"
+D-038,Wok Express,Chicken Manchurian,Manchurian gravy.,description too short; may hide ingredients: manchurian; gluten disagreement
+D-040,The Bake House,Dessert of the Day,,description too short; may hide ingredients: dessert; AI not sure
+D-041,Chowpatty Bites,Grandma's Recipe,A family favourite.,description too short; AI not sure
+D-042,Udupi Corner,Ghee Roast Dosa,Crispy dosa roasted with generous ghee.,may hide ingredients: dosa
+D-044,Punjab Grill House,Aloo Paratha,,description too short; dairy disagreement
+D-045,The Bake House,Vegan Kheer,Dairy free kheer.,description too short; may hide ingredients: kheer; free-from or substitute claim needs checking; nuts disagreement; dairy disagreement
+D-046,Punjab Grill House,Dal Tadka,Tempered yellow lentils.,description too short; dairy disagreement
+D-047,Punjab Grill House,Paneer Butter Masala,Soft paneer in a buttery tomato gravy.,may hide ingredients: gravy; nuts disagreement
+D-048,Wok Express,Veg Hakka Noodles,,description too short
+D-049,Udupi Corner,Pongal,Peppery rice and lentils.,may hide ingredients: pongal; nuts disagreement; dairy disagreement
+D-051,Punjab Grill House,Keema Pav,Spicy keema with pav.,may hide ingredients: keema; dairy disagreement
+D-052,Chowpatty Bites,Sizzler of the Week,,description too short; AI not sure
+D-053,Udupi Corner,Idli Sambar,Steamed rice cakes with lentil sambar.,may hide ingredients: sambar
+D-054,Chowpatty Bites,Badam Milk,Saffron drink.,description too short
+D-055,The Bake House,Kaju Katli,Diamond shaped sweet.,description too short; may hide ingredients: sweet
+D-056,Punjab Grill House,Egg Curry,Home style curry.,description too short; may hide ingredients: curry
+D-057,Punjab Grill House,Shahi Paneer,Paneer in shahi gravy.,may hide ingredients: shahi; nuts disagreement
+D-058,Spice Route,Gosht Rogan Josh,"Kashmiri mutton curry with yoghurt, fennel and red chilli.",may hide ingredients: curry
+D-059,Spice Route,Dal Tadka,,description too short; dairy disagreement
+D-060,Udupi Corner,Combo Meal 3,"Main, rice and a dessert.",may hide ingredients: combo; AI not sure
+D-061,Spice Route,Tandoori Roti,Plain roti.,description too short
+D-062,Udupi Corner,Ghee Roast Dosa,Crispy dosa roasted with generous ghee.,may hide ingredients: dosa
+D-063,Udupi Corner,Bisi Bele Bath,Karnataka style rice.,description too short; nuts disagreement; dairy disagreement
+D-064,Chowpatty Bites,Anda Roll,Kolkata style roll.,description too short
+D-065,Spice Route,Chole Bhature,Chickpeas with bhature.,description too short; dairy disagreement; gluten disagreement
+D-066,Wok Express,Chicken Manchurian,"Fried chicken balls in a soy, garlic and ginger sauce.",may hide ingredients: manchurian; gluten disagreement
+D-067,The Bake House,Gulab Jamun,Fried khoya and maida dumplings soaked in rose sugar syrup.,may hide ingredients: jamun
+D-068,Wok Express,Veg Hakka Noodles,Wheat noodles tossed with vegetables and soy sauce.,may hide ingredients: sauce
+D-069,Coastal Kitchen,Jhinga Fry,Spicy fry.,description too short; gluten disagreement
+D-070,Punjab Grill House,Egg Curry,Boiled eggs in an onion tomato gravy.,may hide ingredients: curry
+D-071,Chowpatty Bites,Masala Chaas,Spiced summer drink.,description too short
+D-072,The Bake House,Kaju Katli,Diamond shaped sweet.,description too short; may hide ingredients: sweet
+D-074,Punjab Grill House,Keema Pav,Spiced minced mutton served with buttered pav buns.,may hide ingredients: keema; dairy disagreement
+D-075,Punjab Grill House,Shahi Paneer,Paneer in shahi gravy.,may hide ingredients: shahi; nuts disagreement
+D-077,Punjab Grill House,Anda Bhurji,"Scrambled eggs with onions, green chillies and butter, served with pav.",may hide ingredients: bhurji
+D-078,Chowpatty Bites,Dahi Puri,Chaat.,description too short
+D-079,Punjab Grill House,Butter Naan,Tandoor bread.,description too short
+D-080,Spice Route,Today's Soup,Ask your server.,description too short; may hide ingredients: soup; AI not sure
+D-081,Udupi Corner,Monsoon Special,Seasonal dish.,description too short; may hide ingredients: special; AI not sure
+D-082,Green Leaf Cafe,Veg Club Sandwich,,description too short; dairy disagreement
+D-083,Chowpatty Bites,Fresh Lime Soda,"Lime juice with soda, sweet or salted.",may hide ingredients: sweet
+D-084,Chowpatty Bites,Kanda Poha,"Flattened rice with onions, peanuts and curry leaves.",may hide ingredients: curry
+D-085,The Bake House,Eggless Chocolate Cake,Eggless sponge with chocolate ganache.,may hide ingredients: cake; free-from or substitute claim needs checking; dairy disagreement
+D-086,Spice Route,Malai Kofta,Kofta in malai gravy.,may hide ingredients: kofta; nuts disagreement; gluten disagreement
+D-087,Udupi Corner,Curd Rice,Comfort rice.,description too short
+D-088,Spice Route,Party Platter,Serves four.,description too short; may hide ingredients: platter; AI not sure
+D-089,Green Leaf Cafe,Margherita Pizza,"Thin crust with tomato sauce, mozzarella and basil.",may hide ingredients: sauce
+D-090,The Bake House,Kaju Katli,Diamond shaped sweet.,description too short; may hide ingredients: sweet
+D-091,Green Leaf Cafe,Garlic Bread,Toasted garlic bread.,description too short; dairy disagreement
+D-092,Spice Route,Kadai Chicken,Chicken in kadai masala.,may hide ingredients: kadai; dairy disagreement
+D-093,Punjab Grill House,Chef's Special Curry,,description too short; may hide ingredients: chef; AI not sure
+D-094,Udupi Corner,Masala Dosa,Crispy dosa with potato filling.,may hide ingredients: dosa; dairy disagreement
+D-095,Wok Express,Kung Pao Chicken,Spicy Sichuan chicken.,description too short; nuts disagreement; gluten disagreement
+D-097,Udupi Corner,Pongal,"Rice and moong dal cooked soft with pepper, cumin, ghee and cashews.",may hide ingredients: pongal
+D-098,Spice Route,Chicken Tikka,Tandoor-grilled chicken pieces.,description too short; may hide ingredients: tikka; dairy disagreement
+D-099,Wok Express,Veg Hakka Noodles,Stir fried noodles.,description too short
+D-101,Coastal Kitchen,Meen Curry,Coastal curry.,description too short; may hide ingredients: curry; AI not sure
+D-103,The Bake House,Mango Lassi,Sweet mango drink.,description too short; may hide ingredients: sweet
+D-104,Green Leaf Cafe,Veg Burger,Classic burger.,description too short; dairy disagreement
+D-106,Chowpatty Bites,Fresh Lime Soda,"Lime juice with soda, sweet or salted.",may hide ingredients: sweet
+D-107,The Bake House,Rasmalai,Bengali sweet.,description too short; may hide ingredients: rasmalai; nuts disagreement; gluten disagreement
+D-108,Udupi Corner,Medu Vada,Lentil fritters.,description too short
+D-109,Chowpatty Bites,Badam Milk,Saffron drink.,description too short
+D-110,Spice Route,Egg Bhurji,"Scrambled eggs with onions, green chillies and butter, served with pav.",may hide ingredients: bhurji
+D-111,Green Leaf Cafe,Margherita Pizza,"Thin crust with tomato sauce, mozzarella and basil.",may hide ingredients: sauce
+D-112,Wok Express,Chicken Manchurian,Manchurian gravy.,description too short; may hide ingredients: manchurian; gluten disagreement
+D-113,The Bake House,Vegan Kheer,,description too short; may hide ingredients: kheer; free-from or substitute claim needs checking; AI not sure; nuts disagreement; dairy disagreement
+D-114,The Bake House,Rice Kheer,,description too short; may hide ingredients: kheer; AI not sure; nuts disagreement
+D-115,Spice Route,Murgh Dum Biryani,Hyderabadi style biryani.,description too short; may hide ingredients: biryani; nuts disagreement; dairy disagreement
+D-116,Spice Route,Garlic Naan,,description too short; AI not sure; dairy disagreement
+D-117,Spice Route,Chicken Tikka,,description too short; may hide ingredients: tikka; AI not sure; dairy disagreement
+D-118,Chowpatty Bites,Fresh Lime Soda,"Lime juice with soda, sweet or salted.",may hide ingredients: sweet
+D-119,Chowpatty Bites,Badam Milk,Saffron drink.,description too short
+D-120,Wok Express,Chicken Momos,Six pieces with red chutney.,may hide ingredients: momos
+D-122,The Bake House,Gajar ka Halwa,Carrots slow cooked in milk and ghee with almonds.,may hide ingredients: halwa
+D-123,Punjab Grill House,Veg Biryani,Dum cooked rice with vegetables.,may hide ingredients: biryani; nuts disagreement; dairy disagreement
+D-124,Punjab Grill House,Aloo Paratha,Stuffed paratha.,description too short; dairy disagreement
+D-125,Spice Route,Paneer Makhani,Soft paneer in a buttery tomato gravy.,may hide ingredients: gravy; nuts disagreement
+D-126,Spice Route,Keema Pav,Spiced minced mutton served with buttered pav buns.,may hide ingredients: keema; dairy disagreement
+D-127,Wok Express,Egg Fried Rice,,description too short; AI not sure; gluten disagreement
+D-129,The Bake House,Vegan Kheer,Dairy free kheer.,description too short; may hide ingredients: kheer; free-from or substitute claim needs checking; nuts disagreement; dairy disagreement
+D-130,Spice Route,Veg Biryani,Dum cooked rice with vegetables.,may hide ingredients: biryani; nuts disagreement; dairy disagreement
+D-131,Green Leaf Cafe,Margherita Pizza,Classic pizza.,description too short; dairy disagreement
+D-133,Udupi Corner,Ghee Roast Dosa,Crispy dosa roasted with generous ghee.,may hide ingredients: dosa
+D-134,Punjab Grill House,Paneer Makhani,"Cottage cheese in tomato gravy with butter, cream and cashew paste.",may hide ingredients: gravy
+D-135,Punjab Grill House,Veg Biryani,Dum cooked rice with vegetables.,may hide ingredients: biryani; nuts disagreement; dairy disagreement
+D-136,The Bake House,Rasmalai,Bengali sweet.,description too short; may hide ingredients: rasmalai; nuts disagreement; gluten disagreement
+D-137,Punjab Grill House,Mutton Rogan Josh,"Kashmiri mutton curry with yoghurt, fennel and red chilli.",may hide ingredients: curry
+D-138,Spice Route,Chicken Tikka,Tandoor-grilled chicken pieces.,description too short; may hide ingredients: tikka; dairy disagreement
+D-139,Chowpatty Bites,Vada Pav,Mumbai burger.,description too short
+D-141,Wok Express,Kung Pao Chicken,"Chicken stir fried with peanuts, dried chillies and soy sauce.",may hide ingredients: sauce
+D-142,The Bake House,Walnut Brownie,,"description too short; AI not sure; diet disagreement: rules veg, AI egg; dairy disagreement"
+D-143,Chowpatty Bites,Paneer Tikka Roll,Paneer roll.,description too short; may hide ingredients: tikka
+D-144,Punjab Grill House,Garlic Naan,Naan with garlic.,description too short; dairy disagreement
+D-145,Wok Express,Veg Momos,Steamed momos.,description too short; may hide ingredients: momos
+D-147,Coastal Kitchen,Rava Fried Fish,Crispy fried fish.,description too short
+D-148,Punjab Grill House,Chicken Biryani,"Basmati rice and chicken marinated in curd, cooked dum style with ghee and saffron.",may hide ingredients: biryani
+D-151,Punjab Grill House,Yellow Dal Fry,Tempered yellow lentils.,description too short; dairy disagreement
+D-152,The Bake House,Eggless Chocolate Cake,"Chocolate cake, no egg.","may hide ingredients: cake; free-from or substitute claim needs checking; diet disagreement: rules egg, AI veg; dairy disagreement"
+D-153,Wok Express,Kung Pao Chicken,,description too short; AI not sure; nuts disagreement; gluten disagreement
+D-154,Punjab Grill House,Butter Chicken,Chicken in makhani gravy.,may hide ingredients: gravy; nuts disagreement
+D-155,Udupi Corner,Medu Vada,Lentil fritters.,description too short
+D-156,Udupi Corner,Masala Dosa,Crispy dosa with potato filling.,may hide ingredients: dosa
+D-157,Udupi Corner,Masala Dosa,"Fermented rice and lentil crepe filled with potato masala, served with sambar and coconut chutney.",may hide ingredients: dosa
+D-158,Spice Route,Paneer Makhani,Soft paneer in a buttery tomato gravy.,may hide ingredients: gravy; nuts disagreement
+D-160,Punjab Grill House,Chicken Tikka,Tandoor-grilled chicken pieces.,description too short; may hide ingredients: tikka; dairy disagreement
+D-161,Green Leaf Cafe,Pesto Pasta,Pasta in green sauce.,may hide ingredients: sauce; dairy disagreement
+D-163,Wok Express,Chilli Paneer,"Batter fried paneer tossed with peppers, soy and chilli sauce.",may hide ingredients: sauce; gluten disagreement
+D-164,Punjab Grill House,Mutton Rogan Josh,Slow cooked Kashmiri curry.,may hide ingredients: curry; dairy disagreement
+D-165,The Bake House,Kaju Katli,,description too short; dairy disagreement
+D-166,Chowpatty Bites,Fresh Lime Soda,Lime soda.,description too short
+D-168,Spice Route,Palak Paneer,Paneer cubes in a smooth spinach gravy.,may hide ingredients: gravy
+D-169,Coastal Kitchen,Meen Curry,Coastal curry.,description too short; may hide ingredients: curry
+D-170,Udupi Corner,Curd Rice,"Rice mixed with yoghurt, tempered with mustard and curry leaves.",may hide ingredients: curry
+D-171,Punjab Grill House,Veg Biryani,"Basmati rice layered with vegetables, saffron, fried onions, cashews and ghee.",may hide ingredients: biryani
+D-172,Punjab Grill House,Chicken Biryani,"Basmati rice and chicken marinated in curd, cooked dum style with ghee and saffron.",may hide ingredients: biryani; nuts disagreement
+D-173,Chowpatty Bites,Special Rice,,description too short; may hide ingredients: special; AI not sure
+D-174,Green Leaf Cafe,Veg Club Sandwich,Club sandwich.,description too short; dairy disagreement
+D-175,Spice Route,Rajma Chawal,Rajma with rice.,description too short; dairy disagreement
+D-176,Spice Route,Malai Kofta,Fried paneer and potato dumplings in a creamy cashew gravy.,may hide ingredients: kofta; gluten disagreement
+D-177,Spice Route,Anda Curry,Home style curry.,description too short; may hide ingredients: curry
+D-178,Green Leaf Cafe,Chocolate Truffle Cake,Rich chocolate cake.,"description too short; may hide ingredients: cake; AI not sure; diet disagreement: rules veg, AI egg; dairy disagreement"
+D-179,Spice Route,Kadai Chicken,"Chicken cooked with capsicum, onions and freshly ground kadai masala.",may hide ingredients: kadai; dairy disagreement
+D-180,The Bake House,Red Velvet Pastry,Red velvet.,"description too short; may hide ingredients: pastry; AI not sure; diet disagreement: rules veg, AI egg; dairy disagreement"
+D-181,Punjab Grill House,Yellow Dal Fry,Tempered yellow lentils.,description too short; dairy disagreement
+D-182,Wok Express,Egg Fried Rice,Fried rice.,description too short; gluten disagreement
+D-183,Wok Express,Veg Momos,Steamed refined flour dumplings filled with cabbage and carrot.,may hide ingredients: momos
+D-184,Wok Express,Veg Momos,Steamed momos.,description too short; may hide ingredients: momos
+D-185,Spice Route,Chole Bhature,Chickpeas with bhature.,description too short; dairy disagreement; gluten disagreement
+D-186,Coastal Kitchen,Meen Curry,Kerala style fish curry with coconut milk and kokum.,may hide ingredients: curry
+D-187,Wok Express,Chicken Momos,Steamed dumplings with minced chicken filling.,may hide ingredients: momos
+D-188,The Bake House,Gajar Halwa,Winter carrot dessert.,description too short; may hide ingredients: halwa; nuts disagreement; dairy disagreement
+D-189,Spice Route,Paneer Makhani,Soft paneer in a buttery tomato gravy.,may hide ingredients: gravy; nuts disagreement
+D-190,Punjab Grill House,Garlic Naan,Naan with garlic.,description too short; dairy disagreement
+D-191,Spice Route,Tandoori Roti,Plain roti.,description too short
+D-192,Green Leaf Cafe,Alfredo Pasta,White sauce pasta.,description too short; may hide ingredients: sauce
+D-193,Green Leaf Cafe,Margherita Pizza,"Thin crust with tomato sauce, mozzarella and basil.",may hide ingredients: sauce
+D-194,Green Leaf Cafe,Greek Salad,Fresh salad.,description too short; dairy disagreement
+D-195,Udupi Corner,Masala Dosa,,description too short; may hide ingredients: dosa; dairy disagreement
+D-196,Coastal Kitchen,Chicken Xacuti,Goan chicken curry with roasted coconut and poppy seeds.,may hide ingredients: curry
+D-197,Coastal Kitchen,Fish Rava Fry,Crispy fried fish.,description too short
+D-198,Spice Route,Egg Curry,Home style curry.,description too short; may hide ingredients: curry
+D-199,Punjab Grill House,Kadai Chicken,Chicken in kadai masala.,may hide ingredients: kadai; dairy disagreement
+D-200,Coastal Kitchen,Rava Fried Fish,Crispy fried fish.,description too short
+D-201,Udupi Corner,Ghee Roast Dosa,Roast dosa.,description too short; may hide ingredients: dosa
+D-202,Coastal Kitchen,Meen Curry,,description too short; may hide ingredients: curry
+D-203,Spice Route,Chole Bhature,Spiced chickpea curry with fried bread made from maida and curd.,may hide ingredients: curry
+D-204,The Bake House,Vegan Kheer,Dairy free kheer.,description too short; may hide ingredients: kheer; free-from or substitute claim needs checking; nuts disagreement; dairy disagreement
+D-205,Spice Route,Gosht Rogan Josh,"Kashmiri mutton curry with yoghurt, fennel and red chilli.",may hide ingredients: curry
+D-206,Chowpatty Bites,Paneer Tikka Roll,Grilled paneer tikka in a wheat roti with mint mayo.,"may hide ingredients: tikka; diet disagreement: rules egg, AI veg"
+D-207,The Bake House,Eggless Chocolate Cake,"Chocolate cake, no egg.","may hide ingredients: cake; free-from or substitute claim needs checking; diet disagreement: rules egg, AI veg; dairy disagreement"
+D-208,Spice Route,Malai Kofta,Fried paneer and potato dumplings in a creamy cashew gravy.,may hide ingredients: kofta; gluten disagreement
+D-209,The Bake House,Rasmalai,Bengali sweet.,description too short; may hide ingredients: rasmalai; nuts disagreement; gluten disagreement
+D-210,Spice Route,Aloo Paratha,Stuffed paratha.,description too short; dairy disagreement
+D-211,Spice Route,Keema Pav,Spiced minced mutton served with buttered pav buns.,may hide ingredients: keema; dairy disagreement
+D-212,Chowpatty Bites,Pani Puri,Six pieces.,description too short
+D-213,Punjab Grill House,Egg Bhurji,"Scrambled eggs with onions, green chillies and butter, served with pav.",may hide ingredients: bhurji
+D-214,Udupi Corner,Idli Sambar,Steamed idlis.,description too short; may hide ingredients: sambar
+D-215,Punjab Grill House,Kadai Chicken,Chicken in kadai masala.,may hide ingredients: kadai
+D-216,Green Leaf Cafe,Coleslaw,Creamy slaw.,"description too short; may hide ingredients: coleslaw; diet disagreement: rules veg, AI egg"
+D-217,Chowpatty Bites,Vada Pav,Spiced potato fritter in a pav with chutneys.,nuts disagreement
+D-218,Green Leaf Cafe,Chocolate Cake,Rich chocolate cake.,"description too short; may hide ingredients: cake; diet disagreement: rules veg, AI egg; dairy disagreement"
+D-219,Chowpatty Bites,Golgappe,Six pieces.,description too short
+D-220,Wok Express,Kung Pao Chicken,Spicy Sichuan chicken.,description too short; nuts disagreement; gluten disagreement
+D-221,Udupi Corner,Ghee Roast Dosa,Crispy dosa roasted with generous ghee.,may hide ingredients: dosa
+D-222,Green Leaf Cafe,Veg Burger,,description too short; AI not sure; dairy disagreement
+D-223,Punjab Grill House,Murgh Makhani,Chicken in makhani gravy.,may hide ingredients: gravy; nuts disagreement
+D-224,Udupi Corner,Bisi Bele Bath,,description too short; AI not sure; nuts disagreement; dairy disagreement
+D-225,Spice Route,Shahi Paneer,Paneer in shahi gravy.,may hide ingredients: shahi; nuts disagreement
+D-226,Chowpatty Bites,Egg Roll,"Paratha coated with egg, rolled with onions and sauces.",dairy disagreement
+D-227,The Bake House,Chocolate Cake,Layered sponge with dark chocolate ganache.,"may hide ingredients: cake; diet disagreement: rules veg, AI egg; dairy disagreement"
+D-228,Wok Express,Veg Hakka Noodles,Wheat noodles tossed with vegetables and soy sauce.,may hide ingredients: sauce
+D-229,Punjab Grill House,Garlic Naan,Naan with garlic.,description too short; dairy disagreement
+D-231,Green Leaf Cafe,Chocolate Truffle Cake,Rich chocolate cake.,"description too short; may hide ingredients: cake; AI not sure; diet disagreement: rules veg, AI egg; dairy disagreement"
+D-232,Spice Route,Aloo Paratha,Stuffed paratha.,description too short; dairy disagreement
+D-233,Spice Route,Navratan Korma,Nine-gem vegetable korma.,description too short; may hide ingredients: korma; nuts disagreement; dairy disagreement
+D-234,The Bake House,Chawal ki Kheer,Classic kheer.,description too short; may hide ingredients: kheer; nuts disagreement
+D-235,Wok Express,Egg Fried Rice,Fried rice.,description too short; AI not sure
+D-237,Udupi Corner,Rava Dosa,Crispy rava dosa.,description too short; may hide ingredients: dosa; dairy disagreement
+D-238,Chowpatty Bites,Pav Bhaji,Mumbai street classic.,description too short; AI not sure; dairy disagreement
+D-239,Udupi Corner,House Special Biryani,Our secret recipe.,"description too short; may hide ingredients: house; AI not sure; diet disagreement: rules veg, AI non-veg; nuts disagreement; dairy disagreement"
+D-240,Wok Express,Chilli Paneer,Indo-Chinese starter.,description too short; AI not sure; gluten disagreement
+D-241,Coastal Kitchen,Jhinga Fry,Spicy fry.,description too short; AI not sure; gluten disagreement
+D-242,Udupi Corner,Rava Upma,"Savoury semolina with mustard seeds, curry leaves and cashews, finished with ghee.",may hide ingredients: curry
+D-243,The Bake House,Rice Kheer,Rice slow cooked in full cream milk with cardamom and almonds.,may hide ingredients: kheer
+D-244,Wok Express,Chicken Manchurian,Manchurian gravy.,description too short; may hide ingredients: manchurian; AI not sure; gluten disagreement
+D-245,Udupi Corner,Curd Rice,Comfort rice.,description too short; AI not sure
+D-246,Punjab Grill House,Tandoori Roti,Plain roti.,description too short
+D-247,Green Leaf Cafe,French Fries,Crispy fries.,description too short; AI not sure
+D-248,Green Leaf Cafe,Garlic Bread,Toasted garlic bread.,description too short; dairy disagreement
+D-250,Green Leaf Cafe,Veg Burger,"Potato and pea patty in a bun with mayo, lettuce and a cheese slice.","AI not sure; diet disagreement: rules egg, AI veg"
+D-251,Green Leaf Cafe,Chicken Caesar Salad,Caesar salad.,description too short; may hide ingredients: caesar; AI not sure; dairy disagreement; gluten disagreement
+D-252,Spice Route,Subz Biryani,Dum cooked rice with vegetables.,may hide ingredients: biryani; AI not sure; nuts disagreement; dairy disagreement
+D-253,Green Leaf Cafe,Chicken Caesar Salad,"Romaine, grilled chicken, croutons, parmesan and a dressing of egg yolk and anchovy.",may hide ingredients: caesar
+D-254,Spice Route,Chole Bhature,Chickpeas with bhature.,description too short; gluten disagreement
+D-255,Udupi Corner,Idli Sambar,Steamed rice cakes with lentil sambar.,may hide ingredients: sambar
+D-256,Wok Express,Kung Pao Chicken,Spicy Sichuan chicken.,description too short; AI not sure; nuts disagreement; gluten disagreement
+D-257,Punjab Grill House,Anda Bhurji,Spicy bhurji with pav.,may hide ingredients: bhurji; dairy disagreement
+D-258,Udupi Corner,Idli Sambar,Steamed rice cakes with lentil sambar.,may hide ingredients: sambar
+D-259,Wok Express,Chilli Paneer,Indo-Chinese starter.,description too short; AI not sure; gluten disagreement
+D-260,Wok Express,Chicken Manchurian,Manchurian gravy.,description too short; may hide ingredients: manchurian; AI not sure; gluten disagreement
+D-261,The Bake House,Kaju Katli,,description too short
+D-262,The Bake House,Gulab Jamun,"Two pieces, served warm.",may hide ingredients: jamun
+D-263,The Bake House,Red Velvet Pastry,Red velvet.,"description too short; may hide ingredients: pastry; AI not sure; diet disagreement: rules veg, AI egg; dairy disagreement"
+D-264,Udupi Corner,Pongal,Peppery rice and lentils.,may hide ingredients: pongal; nuts disagreement; dairy disagreement
+D-266,Punjab Grill House,Chicken Tikka,Tandoor-grilled chicken pieces.,description too short; may hide ingredients: tikka; dairy disagreement
+D-267,Green Leaf Cafe,French Fries,Crispy fries.,description too short
+D-268,Spice Route,Mixed Starter Platter,Assorted starters for two.,"may hide ingredients: platter; AI not sure; diet disagreement: rules veg, AI non-veg; nuts disagreement; dairy disagreement; gluten disagreement"
+D-270,Udupi Corner,Thayir Sadam,"Rice mixed with yoghurt, tempered with mustard and curry leaves.",may hide ingredients: curry
+D-272,Udupi Corner,Masala Dosa,"Fermented rice and lentil crepe filled with potato masala, served with sambar and coconut chutney.",may hide ingredients: dosa
+D-273,Chowpatty Bites,Paneer Tikka Roll,Paneer roll.,description too short; may hide ingredients: tikka
+D-274,Udupi Corner,Rava Upma,"Savoury semolina with mustard seeds, curry leaves and cashews, finished with ghee.",may hide ingredients: curry
+D-275,Chowpatty Bites,Chicken Shawarma,Shawarma roll.,description too short; may hide ingredients: shawarma
+D-276,Udupi Corner,Upma,South Indian breakfast.,description too short; AI not sure; nuts disagreement; dairy disagreement
+D-277,Punjab Grill House,Jeera Rice,Cumin rice.,description too short
+D-278,Udupi Corner,Upma,"Savoury semolina with mustard seeds, curry leaves and cashews, finished with ghee.",may hide ingredients: curry
+D-279,Chowpatty Bites,Chicken Shawarma,Grilled chicken in pita with garlic sauce.,may hide ingredients: shawarma
+D-280,Udupi Corner,Pongal,Peppery rice and lentils.,may hide ingredients: pongal; nuts disagreement; dairy disagreement
+D-281,Green Leaf Cafe,French Fries,Crispy fries.,description too short
+D-282,Wok Express,Veg Momos,Steamed momos.,description too short; may hide ingredients: momos
+D-283,The Bake House,Red Velvet Pastry,Red velvet.,"description too short; may hide ingredients: pastry; diet disagreement: rules veg, AI egg; dairy disagreement"
+D-284,Udupi Corner,Thayir Sadam,Comfort rice.,description too short
+D-285,Coastal Kitchen,Fish Curry,,description too short; may hide ingredients: curry; AI not sure
+D-286,Green Leaf Cafe,Pesto Pasta,Pasta in green sauce.,may hide ingredients: sauce; dairy disagreement
+D-287,Punjab Grill House,Mutton Rogan Josh,"Kashmiri mutton curry with yoghurt, fennel and red chilli.",may hide ingredients: curry
+D-288,Green Leaf Cafe,Veg Club Sandwich,Club sandwich.,description too short; dairy disagreement
+D-289,Spice Route,Palak Paneer,Paneer cubes in a smooth spinach gravy.,may hide ingredients: gravy
+D-290,Wok Express,Veg Momos,Steamed momos.,description too short; may hide ingredients: momos
+D-291,Udupi Corner,Rava Dosa,"Thin crispy crepe made with semolina, rice flour and cumin.",may hide ingredients: dosa
+D-292,Chowpatty Bites,Poha,"Flattened rice with onions, peanuts and curry leaves.",may hide ingredients: curry
+D-293,Chowpatty Bites,Paneer Tikka Roll,Paneer roll.,description too short; may hide ingredients: tikka
+D-294,Spice Route,Murgh Dum Biryani,"Basmati rice and chicken marinated in curd, cooked dum style with ghee and saffron.",may hide ingredients: biryani
+D-295,The Bake House,Eggless Chocolate Cake,"Chocolate cake, no egg.","may hide ingredients: cake; free-from or substitute claim needs checking; diet disagreement: rules egg, AI veg; dairy disagreement"
+D-296,Chowpatty Bites,Anda Roll,Kolkata style roll.,description too short
+D-297,Green Leaf Cafe,Coleslaw,,description too short; may hide ingredients: coleslaw; AI not sure
+D-298,The Bake House,Gajar Halwa,Carrots slow cooked in milk and ghee with almonds.,may hide ingredients: halwa
+D-300,Green Leaf Cafe,Cream of Mushroom Soup,Creamy soup.,description too short; may hide ingredients: soup; gluten disagreement
